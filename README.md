@@ -30,3 +30,14 @@ You can further request to expand the component into a **Full Homepage** (8 uniq
 
 ---
 *Forged with Antigravity.*
+
+## OpenAI Agents SDK Skill (Branch: feature/openai-agents-sdk)
+
+This branch contains a comprehensive skill for the OpenAI Agents SDK (TypeScript).
+
+### Installation
+
+You can clone this specific branch using:
+```bash
+git clone -b feature/openai-agents-sdk https://github.com/IncomeStreamSurfer/antigravity-skills.git
+```
