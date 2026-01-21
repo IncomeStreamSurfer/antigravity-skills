@@ -13,5 +13,5 @@ This branch contains a comprehensive skill for the OpenAI Agents SDK (TypeScript
 
 You can clone this specific branch using:
 ```bash
-git clone -b feature/openai-agents-sdk https://github.com/IncomeStreamSurfer/antigravity-skills.git
+git clone -b feature/openai-agents-sdk --single-branch https://github.com/IncomeStreamSurfer/antigravity-skills.git
 ```
