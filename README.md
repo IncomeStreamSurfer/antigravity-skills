@@ -1,5 +1,7 @@
 # Antigravity Skills
 
+> **Free community:** the current version of this, plus my other Claude Code skills, prompts and courses, is in my free Skool community: https://www.skool.com/iss-ai-automation-school-6342/about
+
 A collection of high-fidelity, metaphor-driven UI design skills for agentic workflows.
 
 ## AI SEO Content Generator
